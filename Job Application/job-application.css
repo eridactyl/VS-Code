@@ -1,0 +1,120 @@
+body {
+  font-family: Cursive, sans-serif;
+  background: mediumpurple;
+  padding: 10px;
+}
+
+.container {
+  background: lavender;
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 400px;
+  min-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.title {
+   text-align: center;
+   color: indigo;
+}
+
+p {
+  font-size:17px;
+}
+
+
+p:after {
+  content: "💜";
+}
+
+hr {
+   height: 4px;
+   background:orange;
+   border: none;
+}
+
+.radiogroup {
+  margin-bottom: 10px;
+}
+
+input:first-of-type {
+  font-family: cursive;
+}
+
+input, #position, .radio-group, #message {
+  margin: 6px 0px;
+}
+
+#position:hover {
+  cursor: pointer;
+}
+
+fieldset {
+   border: orchid 2px solid;
+}
+input:not(#part-time, #full-time) {
+  border: orchid 2px solid;
+  display: block;
+}
+
+input:focus, textarea:focus {
+  border: 3px orchid solid;
+}
+
+input:invalid, select:invalid, textarea:invalid {
+  border: 2px orange solid;
+  border-radius: 15px;
+}
+
+input:valid, select:valid, textarea:valid {
+  border: 2px orchid solid;
+  border-radius: 15px;
+}
+
+#submit {
+  margin-top: 10px;
+  width: 100px;
+
+}
+
+button:hover {
+  background-color: indigo;
+  cursor: pointer;
+  border: solid indigo 2px;
+  color: white;
+}
+
+
+fieldset label:hover {
+  color: orange;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+fieldset input[type="radio"]:checked + label {
+  color: blueviolet;
+  font-weight: bold;
+}
+
+textarea {
+  display: block;
+  min-width:300px;
+}
+
+#message {
+  min-width:300px;
+  min-height:100px;
+}
+
+#reason-why {
+  margin-top: 20px;
+}
+
+#note {
+  display: block;
+  font-size:12px;
+}
+::placeholder {
+  padding: 4px;
+}

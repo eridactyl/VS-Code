@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Role Application Form</title>
+    <meta name="description" content="New to Erica's life? Choose your role.">
+    <link rel="stylesheet" href="job-application.css">
+</head>
+<body>
+
+<div class="container">
+    <h1 class="title">Role Application Form</h1>
+    <p>New to Erica's life? Choose your role.</p>
+    <hr>
+    <form>
+        <label for="name">Full Name *</label>
+        <input type="text" id="name" name="name" required>
+        <label for="position">Position: *</label>
+        <select id="position" name="position" required>
+            <option selected value="none">Select a position</option>
+            <option value="nemesis">Nemesis</option>
+            <option value="lab-partner">Side character</option>
+            <option value="lab-partner">Lab partner</option>
+            <option value="bestie">Bestie</option>
+            <option value="pookie">Pookie</option>
+            <option value="husbando">Husbando</option>
+            <option value="Other">Other (please specify below)</option>
+        </select>
+
+        <fieldset class="radio-group">
+        <legend>Availability *</legend>
+            <input type="radio" name="availability" value="full-time" id="full-time">
+            <label for="full-time" >Full-Time</label>
+            <input type="radio" name="availability" value="part-time" id="part-time" >
+            <label for="part-time">Part-Time</label>
+        </fieldset>
+    <label name="role-reason" for="message" id="reason-why">Why did you choose this role?</label>
+    <label for="message" id="note"> (Please include  role  if you selected &quot;other&quot; on the dropdown above.) </label>
+    <textarea id="message" placeholder="Reason here."></textarea>
+    <button type="submit" id="submit">Submit</button>
+    </form>
+</div>
+<script src="job-application.js"></script>
+</body>
+</html>
